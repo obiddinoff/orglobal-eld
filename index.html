@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OR Global ELD — PT30 ELD device, cable included · $150</title>
+  <meta name="description" content="Brand-new PT30 ELD devices with the cable your truck needs. $150 all-in, free 2-day shipping across the USA. Secure checkout by Stripe." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ TOP STRIP ============ -->
+  <div class="strip">
+    <div class="wrap strip__inner">
+      <span><b>Free 2-day shipping</b> across the USA</span>
+      <span class="strip__sep" aria-hidden="true"></span>
+      <span>Brand-new, sealed devices</span>
+      <span class="strip__sep" aria-hidden="true"></span>
+      <span>Cable included in the price</span>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="OR Global ELD home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="7" fill="var(--amber)"/>
+          <text x="16" y="21" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="13" letter-spacing="-.5" fill="#111">OR</text>
+        </svg>
+        <span class="brand__name">OR Global<span class="brand__eld">ELD</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#order">Device</a>
+        <a href="#cables">Cable guide</a>
+        <a href="#apps">Compatible apps</a>
+        <a href="#fleet">Fleet pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn--amber btn--sm" href="#order">
+        Order now
+        <span class="cart-count" id="navCount" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="dot"></span> ELD hardware · in stock · ships today</p>
+          <h1 class="hero__title">Plug in.<br/>Log every mile.<br/><span class="hl">Stay Compliant.</span></h1>
+          <p class="hero__lead">Brand-new <b>PT30</b> ELD devices with the cable your truck needs, ready for the ELD app you already use.</p>
+
+          <div class="hero__price">
+            <div class="price-tag">
+              <span class="price-tag__cur">$</span><span class="price-tag__num">150</span>
+              <span class="price-tag__note">device + cable<br/>free shipping</span>
+            </div>
+            <a class="btn btn--amber btn--lg" href="#order">
+              Build your order
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero__ticks">
+            <li>Works with HOS247, Blue Star, Factor, TT ELD &amp; more</li>
+            <li>Choose OBD2, J1939, RP1226 or J1708</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="plate">
+            <div class="plate__head">
+              <span>UNIT</span><span id="heroModel">PT30</span><span class="plate__led"></span>
+            </div>
+            <div class="plate__photo">
+              <img src="assets/pt30-device.webp" width="1400" height="1400" alt="PT30 ELD device" fetchpriority="high" />
+            </div>
+            <div class="plate__foot">
+              <div><small>CONNECT</small><b>Bluetooth</b></div>
+              <div><small>INSTALL</small><b>~5 min</b></div>
+              <div><small>CABLE</small><b>Included</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOS duty-status graph -->
+      <div class="hos" aria-hidden="true">
+        <div class="wrap">
+          <div class="hos__grid">
+            <div class="hos__labels"><span>OFF</span><span>SB</span><span>D</span><span>ON</span></div>
+            <svg class="hos__svg" viewBox="0 0 960 120" preserveAspectRatio="none">
+              <g class="hos__rows">
+                <line x1="0" y1="15" x2="960" y2="15"/><line x1="0" y1="45" x2="960" y2="45"/>
+                <line x1="0" y1="75" x2="960" y2="75"/><line x1="0" y1="105" x2="960" y2="105"/>
+              </g>
+              <g class="hos__ticks"></g>
+              <path class="hos__line" d="M0 15 H170 V45 H300 V105 H330 V75 H560 V105 H590 V75 H760 V105 H800 V15 H960"/>
+            </svg>
+          </div>
+          <div class="hos__hours"><span>MID</span><span>3</span><span>6</span><span>9</span><span>NOON</span><span>15</span><span>18</span><span>21</span><span>MID</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST ROW ============ -->
+    <section class="trust" aria-label="Why buy here">
+      <div class="wrap trust__grid">
+        <div class="trust__item">
+          <svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" /><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
+          <div><b>Free 2-day shipping</b><span>Anywhere in the USA</span></div>
+        </div>
+        <div class="trust__item">
+          <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+          <div><b>Brand-new &amp; sealed</b><span>Never refurbished</span></div>
+        </div>
+        <div class="trust__item">
+          <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4"/></svg>
+          <div><b>30-day returns</b><span>On unused devices</span></div>
+        </div>
+        <div class="trust__item">
+          <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <div><b>Secure checkout</b><span>Payments by Stripe</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ORDER / CONFIGURATOR ============ -->
+    <section class="order section" id="order">
+      <div class="wrap">
+        <header class="section__head">
+          <span class="marker"><small>MILE</small>01</span>
+          <div>
+            <h2>Build your order</h2>
+            <p>Pick your cable, choose how many, check out. Every PT30 includes one cable at no extra cost.</p>
+          </div>
+        </header>
+
+        <div class="order__grid">
+          <!-- Left: live preview -->
+          <aside class="preview">
+            <div class="preview__stage" id="stage" data-view="photo">
+              <div class="stage__view stage__view--setup"><div class="device-svg" data-device></div></div>
+              <div class="stage__view stage__view--photo" id="stagePhoto"><img id="stageImg" src="assets/pt30-j1939-kit.webp" width="1400" height="1400" alt="PT30 ELD device with 9-pin J1939 cable" /></div>
+              <div class="preview__badge" id="stageBadge"><span id="pvModel">PT30</span> + <span id="pvCable">J1939 9-pin</span></div>
+              <span class="stage__caption" id="stageCaption">PT30 + 9-pin J1939 cable</span>
+            </div>
+            <div class="thumbs" id="thumbs" role="tablist" aria-label="Product photos"></div>
+            <div class="box">
+              <h3>What's in the box</h3>
+              <ul class="box__list">
+                <li><span class="box__qty">1×</span> <span id="boxDevice">PT30 ELD device</span> <em>brand-new</em></li>
+                <li><span class="box__qty">1×</span> <span id="boxCable">9-pin J1939 cable</span> <em>included</em></li>
+                <li><span class="box__qty">1×</span> Quick-start install card</li>
+              </ul>
+            </div>
+          </aside>
+
+          <!-- Right: steps -->
+          <form class="config" id="configForm" novalidate>
+            <fieldset class="step">
+              <legend><span class="step__n">1</span> Choose your cable <a class="legend__link" href="#cables">Cable guide</a></legend>
+              <div class="choice-grid choice-grid--cables" role="radiogroup" id="cableChoices"></div>
+              <button type="button" class="vin-cta" data-vin-open>
+                <span class="vin-cta__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span>
+                <span><b>Not sure what cable your truck needs?</b><span>Check with your VIN. It takes 10 seconds.</span></span>
+                <span class="vin-cta__go" aria-hidden="true">Check with VIN →</span>
+              </button>
+            </fieldset>
+
+            <fieldset class="step step--qty">
+              <legend><span class="step__n">2</span> Quantity</legend>
+              <div class="qty">
+                <button type="button" class="qty__btn" data-qty="-1" aria-label="Decrease quantity">−</button>
+                <input class="qty__input" id="qty" type="number" inputmode="numeric" min="1" max="19" value="1" aria-label="Quantity" />
+                <button type="button" class="qty__btn" data-qty="1" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn--ghost" id="addLine">+ Add to order</button>
+            </fieldset>
+
+            <!-- Summary -->
+            <div class="summary" aria-live="polite">
+              <div class="summary__head">
+                <h3>Order summary</h3>
+                <span class="mono summary__count" id="sumCount">1 device</span>
+              </div>
+              <ul class="summary__lines" id="sumLines"></ul>
+              <div class="summary__row"><span>Shipping</span><span class="ok">Free · 2-day</span></div>
+              <div class="summary__row"><span>Tax</span><span>Calculated at checkout</span></div>
+              <div class="summary__total"><span>Total</span><span id="sumTotal">$150.00</span></div>
+
+              <button type="submit" class="btn btn--amber btn--block btn--lg" id="checkoutBtn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span id="checkoutLabel">Secure checkout · $150.00</span>
+              </button>
+              <p class="summary__error" id="checkoutError" role="alert" hidden></p>
+              <p class="summary__fine">
+                Card, Apple Pay, Google Pay &amp; more, processed by <b>Stripe</b>. We never see your card details.
+                Ordering 20+ devices? <a href="#fleet">Get fleet pricing</a>.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CABLE GUIDE ============ -->
+    <section class="cables section section--dark" id="cables">
+      <div class="wrap">
+        <header class="section__head">
+          <span class="marker"><small>MILE</small>02</span>
+          <div>
+            <h2>Which cable fits your truck?</h2>
+            <p>Find the diagnostic port under the dash, usually near the driver's left knee, and match its shape.</p>
+          </div>
+        </header>
+        <div class="cable-guide" id="cableGuide"></div>
+        <div class="cable-help">
+          <div>
+            <b>Still not sure?</b>
+            <span>Enter your VIN for an instant match, or call us with your truck's make, model and year.</span>
+          </div>
+          <div class="cable-help__btns">
+            <button type="button" class="btn btn--amber" data-vin-open>Check with VIN</button>
+            <a class="btn btn--outline-light" href="tel:+15135057103">Call us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features section">
+      <div class="wrap">
+        <header class="section__head">
+          <span class="marker"><small>MILE</small>03</span>
+          <div>
+            <h2>Built for the cab, the office &amp; the inspection</h2>
+            <p>The device reads the engine. Your ELD app does the rest.</p>
+          </div>
+        </header>
+        <div class="feat-grid">
+          <article class="feat">
+            <span class="feat__ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3>Automatic HOS logging</h3>
+            <p>Engine hours, miles and drive time are recorded from the truck's ECM, so drivers don't log them by hand.</p>
+          </article>
+          <article class="feat">
+            <span class="feat__ic"><svg viewBox="0 0 24 24"><path d="M7 8l5-5 5 5M12 3v12"/><path d="M5 13v6h14v-6"/></svg></span>
+            <h3>Bluetooth pairing</h3>
+            <p>Pairs with the driver's phone or tablet in your ELD app. No extra hardware to mount.</p>
+          </article>
+          <article class="feat">
+            <span class="feat__ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <h3>Location &amp; trip data</h3>
+            <p>Feeds position and movement data to your ELD app, so dispatch can see where the truck is.</p>
+          </article>
+          <article class="feat">
+            <span class="feat__ic"><svg viewBox="0 0 24 24"><path d="M10.3 3.9L2.5 18a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>
+            <h3>Engine diagnostics</h3>
+            <p>Reads engine data and fault codes from the diagnostic port, wherever your ELD app supports it.</p>
+          </article>
+          <article class="feat">
+            <span class="feat__ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg></span>
+            <h3>Roadside-ready</h3>
+            <p>Logs can be shown on the driver's device or sent to the officer from your ELD app during an inspection.</p>
+          </article>
+          <article class="feat">
+            <span class="feat__ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+            <h3>5-minute install</h3>
+            <p>Plug the cable into the diagnostic port, connect the device, pair it in the app. No tools or mechanic needed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPATIBLE APPS ============ -->
+    <section class="apps section section--paper2" id="apps">
+      <div class="wrap apps__grid">
+        <header class="section__head section__head--stack">
+          <span class="marker"><small>MILE</small>04</span>
+          <div>
+            <h2>Keep the ELD app you already use</h2>
+            <p>Our devices work with many popular ELD providers. Keep your account and your logs, and just add the hardware.</p>
+          </div>
+        </header>
+        <div>
+          <ul class="app-chips">
+            <li>HOS247</li><li>Blue Star ELD</li><li>Green Light ELD</li><li>Quantum ELD</li>
+            <li>Factor ELD</li><li>TT ELD</li><li>Five ELD</li><li class="app-chips__more">+ more</li>
+          </ul>
+          <p class="hint">App names belong to their owners. Support can vary by device, so check with your provider or <a href="#contact">ask us</a> before ordering.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="how section">
+      <div class="wrap">
+        <header class="section__head">
+          <span class="marker"><small>MILE</small>05</span>
+          <div><h2>From checkout to on-duty in three stops</h2></div>
+        </header>
+        <ol class="route">
+          <li class="route__stop">
+            <span class="route__pin">A</span>
+            <h3>Order online</h3>
+            <p>Choose your device and cable, then pay securely with Stripe. You'll get an email receipt right away.</p>
+          </li>
+          <li class="route__stop">
+            <span class="route__pin">B</span>
+            <h3>Delivered in 2 days</h3>
+            <p>We ship fast and free across the USA, with tracking sent to your email.</p>
+          </li>
+          <li class="route__stop">
+            <span class="route__pin route__pin--end">C</span>
+            <h3>Plug in &amp; pair</h3>
+            <p>Connect it to the diagnostic port, pair it in your ELD app and start driving.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FLEET ============ -->
+    <section class="fleet" id="fleet">
+      <div class="tape" aria-hidden="true"></div>
+      <div class="wrap fleet__grid">
+        <div>
+          <p class="eyebrow eyebrow--dark">Fleets · ELD providers · resellers</p>
+          <h2>Outfitting 20+ trucks?</h2>
+          <p>Get wholesale pricing on bulk orders of PT30 devices, with mixed cable types in one shipment.</p>
+        </div>
+        <form class="fleet__form" id="fleetForm">
+          <div class="field"><label for="fName">Name</label><input id="fName" name="name" required autocomplete="name" /></div>
+          <div class="field"><label for="fCompany">Company</label><input id="fCompany" name="company" autocomplete="organization" /></div>
+          <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" required autocomplete="email" /></div>
+          <div class="field"><label for="fQty">Devices needed</label><input id="fQty" name="qty" type="number" min="20" value="20" /></div>
+          <div class="field field--full"><label for="fNote">Cable mix (optional)</label><input id="fNote" name="note" placeholder="e.g. 15 × J1939, 10 × OBD2" /></div>
+          <button class="btn btn--dark btn--block" type="submit">Request fleet quote</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section" id="faq">
+      <div class="wrap faq__grid">
+        <header class="section__head section__head--stack">
+          <span class="marker"><small>MILE</small>06</span>
+          <div>
+            <h2>Questions drivers ask</h2>
+            <p>Still have a question? <a href="#contact">Contact us</a>. A real person answers.</p>
+          </div>
+        </header>
+        <div class="faq__list">
+          <details open>
+            <summary>Does the $150 include an ELD subscription?</summary>
+            <p>No. $150 covers the brand-new device and one cable of your choice. Your logs run through your ELD provider's app and plan, such as HOS247, Factor or TT ELD.</p>
+          </details>
+          <details>
+            <summary>Which cable do I need?</summary>
+            <p>Most heavy-duty Freightliner, Kenworth, Peterbilt, International and Western Star trucks use the 9-pin J1939 port. Volvo and Mack 2014+, and most light and medium-duty trucks, use 16-pin OBD2. Newer trucks such as Volvo 2025+ may use RP1226. Older trucks, roughly pre-2000, often use the 6-pin J1708. Use our <button type="button" class="linkbtn" data-vin-open>VIN cable check</button> or the <a href="#cables">cable guide</a>.</p>
+          </details>
+          <details>
+            <summary>Are the devices new?</summary>
+            <p>Yes. Every device is brand-new and sealed. We never sell refurbished or used units.</p>
+          </details>
+          <details>
+            <summary>How fast is shipping?</summary>
+            <p>Shipping is free with 2-day delivery anywhere in the continental USA. You'll get a tracking number by email once your order ships.</p>
+          </details>
+          <details>
+            <summary>Can I order different cables for different trucks?</summary>
+            <p>Yes. Choose a cable and quantity, tap <b>Add to order</b>, then choose the next cable. Each line can have its own cable.</p>
+          </details>
+          <details>
+            <summary>What if it doesn't work with my truck or app?</summary>
+            <p>Contact us within 30 days. We'll swap the cable or refund unused devices returned in their original packaging.</p>
+          </details>
+          <details>
+            <summary>Is checkout secure?</summary>
+            <p>Yes. Payments are handled by Stripe, a payment processor used by millions of businesses. Your card details go straight to Stripe and never touch our servers.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot" id="contact">
+    <div class="tape" aria-hidden="true"></div>
+    <div class="wrap foot__grid">
+      <div>
+        <a class="brand brand--light" href="#top">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="7" fill="var(--amber)"/>
+            <text x="16" y="21" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="900" font-size="13" letter-spacing="-.5" fill="#111">OR</text>
+          </svg>
+          <span class="brand__name">OR Global<span class="brand__eld">ELD</span></span>
+        </a>
+        <p class="foot__tag">ELD hardware for owner-operators, fleets and ELD providers across the USA.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15135057103" data-contact="phone">(513) 505-7103</a></li>
+          <li><a href="mailto:ogabekruzimurodovoh@gmail.com" data-contact="email">ogabekruzimurodovoh@gmail.com</a></li>
+          <li>Mon–Sat · 8am–5pm</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#order">PT30 ELD</a></li>
+          <li><button type="button" class="linkbtn linkbtn--foot" data-vin-open>Cable check by VIN</button></li>
+          <li><a href="#cables">Cable guide</a></li>
+          <li><a href="#fleet">Fleet pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="#faq">Shipping</a></li>
+          <li><a href="#faq">Returns</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap foot__bottom">
+      <span>© <span id="year"></span> OR GLOBAL LLC. All rights reserved.</span>
+      <span>PT30 and ELD app names are trademarks of their respective owners.</span>
+    </div>
+  </footer>
+
+  <!-- ============ VIN CABLE CHECK ============ -->
+  <dialog class="vin" id="vinDialog" aria-labelledby="vinTitle">
+    <button type="button" class="vin__x" data-vin-close aria-label="Close">×</button>
+    <p class="eyebrow eyebrow--ink">Cable finder</p>
+    <h2 id="vinTitle">Check your cable by VIN</h2>
+    <p class="vin__lead">Enter your truck's 17-character VIN. It's on the driver's door jamb, your registration or your insurance card.</p>
+    <form id="vinForm" class="vin__form" novalidate>
+      <label class="sr-only" for="vinInput">VIN</label>
+      <input id="vinInput" name="vin" maxlength="17" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. 3AKJHHDR5JSJV1234" />
+      <button class="btn btn--amber" type="submit" id="vinBtn">Check</button>
+    </form>
+    <div class="vin__count mono" id="vinCount">0 / 17</div>
+    <div id="vinResult" class="vin__result" aria-live="polite"></div>
+    <p class="vin__fine">VIN lookup uses the free NHTSA vehicle database. A few trucks have more than one port, so take a quick look under the dash to confirm. Questions? Call <a href="tel:+15135057103">(513) 505-7103</a>.</p>
+  </dialog>
+
+  <!-- mobile sticky buy bar -->
+  <div class="buybar" id="buybar">
+    <div><b id="bbTotal">$150</b><span>device + cable · free shipping</span></div>
+    <a class="btn btn--amber btn--sm" href="#order">Order</a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

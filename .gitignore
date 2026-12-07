@@ -1,0 +1,6 @@
+node_modules
+.env
+.vercel
+.claude
+*.zip
+.DS_Store

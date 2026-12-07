@@ -1,0 +1,6 @@
+.claude
+*.zip
+.env
+.env.*
+!.env.example
+README.md

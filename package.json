@@ -1,0 +1,10 @@
+{
+  "name": "eld-store",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ELD device storefront with Stripe Checkout",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "stripe": "^17.0.0"
+  }
+}
